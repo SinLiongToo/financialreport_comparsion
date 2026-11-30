@@ -707,6 +707,12 @@ python main.py --export-static
 
 ## 16. 最新修復與優化 (Change Log)
 
+- **v3.17.3 (2026-11-30)**：
+  - **最新 2026 Q3 實體憑證審計與產業戰略研報正式發布 (2026-11-30 Audited Facts Edition)**：
+    - **Google (Alphabet) 2026 Q3 法定 Form 10-Q 嚴格覆核與會計純益修正**：針對 `googl_metrics_quarterly.json` 及全數別名庫落實三層審計，修正 2026 Q3 會計淨利為 **$26,468M (稀釋 EPS $2.12)**，精確解釋淨利 YoY 下滑 24.33% 係因業外有價證券未實現評價損失 -$82.2億美元（相對於去年同期未實現利益 +$127.6億美元），排除採集期別錯位；並確認單季營業利益 $40,576M (營益率 31.81%)、CapEx $51,355M (佔營收 40.25%)、FCF -$9,065M (-7.11%) 及雲端待履行合約 $5,608億美元。
+    - **Palantir (PLTR) 2026 Q3 Form 10-Q 完整採集與結構化解析**：新增 2026 Q3 實體憑證與無損 Markdown (`PALANTIR_2026_Q3_10-Q.md`)，更新季度指標（營收 $2,313.41M, 毛利率 83.43%, 營業利益首破十億大關達 $1,084.85M / 營益率 46.89%, 商業板塊年增 +112.95% 至 $1,167.87M），並將其對標數據整合入產業研報對標矩陣。
+    - **多期歷史存檔與期別篩選器升級 (Multi-Edition Archive & Date Picker)**：升級 Edition 選擇器為 9 篇全庫，支援秒級調閱「🔥 2026-11-30：2026 Q3 萬億資本開支與 10-Q 實體憑證審計（最新）」與「📁 2026-10-30：2026 Q3 資本開支初報存檔（歷史期別）」，保留過往初報並賦予全新審計研報獨立檢視視角。
+
 - **v3.17.2 (2026-11-03)**：
   - **修復 GitHub Actions CI 自動化工作流失敗 (Fix CI Failure in Daily Stock Sync)**：
     - **解決雲端環境缺實體 PDF 之審計中斷**：因原始 PDF 檔案容量龐大，依據標準規範設於 .gitignore 不提交至 Git。先前 alidate_company.py 整合三層一致性檢驗時未隔離 CI 環境，導致 GitHub Actions runner 因找不到實體 PDF 而退出 exit code 1。
@@ -1397,6 +1403,10 @@ python main.py --export-static
 * commit v3.9.0 - feat: integrate Cadence (CDNS) and Marvell (MRVL) 6-year audited reports, segment breakdowns, and quarterly analytics
 * commit v3.8.0 - feat: integrate Tokyo Electron (8035.T), Linde (LIN), and Synopsys (SNPS) 6-year audited reports, segment breakdowns, and quarterly analytics
 * commit v3.7.0 - feat: integrate Air Liquide S.A. (AI.PA) 6-year audited financial reports, segment breakdowns, and quarterly analytics
+* commit v3.17.3 - feat: publish 2026-11-30 audited 10-Q facts edition, integrate Google & Palantir Q3 physical certifications, and expand multi-edition archive picker
+* commit v3.17.2 - fix: resolve CI failure in daily stock sync by decoupling tri-layer physical PDF check from fast CI validation
+* commit v3.17.1 - fix: resolve comparative column shift in Google 10-Q net income and ensure strict mathematical consistency
+* commit v3.17.0 - feat: expand Industry Strategic Insights archive with 2026 Q3 hyperscaler CapEx supercycle deep dive and multi-edition picker
 * commit v3.6.0 - feat: integrate Tesla (TSLA) and Renesas Electronics (6723.T) 6-year audited reports, sales breakdowns, and quarterly analytics
 * commit v3.5.2 - feat: expand ultra-wide canvas width to max-w-[1720px] and streamline dual-tier responsive header
 * commit v3.5.1 - fix: resolve desktop header title squishing by adopting spacious two-row responsive layout
@@ -1444,4 +1454,4 @@ python main.py --export-static
 ```
 
 ---
-**Last Updated**: 2026-10-30 | **Current Version**: v3.15.0
+**Last Updated**: 2026-11-30 | **Current Version**: v3.17.3
