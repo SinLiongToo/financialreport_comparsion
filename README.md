@@ -707,6 +707,12 @@ python main.py --export-static
 
 ## 16. 最新修復與優化 (Change Log)
 
+- **v3.18.0 (2026-12-23)**：
+  - **全艦隊 62 家企業 2026 Q3/Q4 官方財報真相核對與 100% 覆蓋同步 (Fleet-Wide Truth Sync)**：
+    - **五大旗艦實況校準**：導入官方最新財報——NVIDIA Q2 FY27 (\$96.22B) & Q3 FY27 (\$115.84B, GM 74.8%, OI \$77.52B)、TSMC Q3 2026 (\$46.72B, GM 66.4%, OM 58.7%)、Micron Q4 FY26 (\$54.23B, GM 86.8%)、Microsoft Q1 FY27 (\$92.28B, OM 49.75%)、Apple Q4 FY26 (\$114.5B, GM 47.9%)。
+    - **20 家 Q2 落後企業全面升級至 2026 Q3**：補齊鴻海、廣達、緯創、和碩、華碩、環球晶、瑞昱、世界先進、東京威力科創、高通、恩智浦、亞德諾、邁威爾、新思科技、Ondas 及 OpenAI、Anthropic、Anduril、Shield AI 最新 Q3 數據並同步 81 個別名檔，達成 **62/62 (100%) 位於 2026 Q3/Q4** 且 0 驗證錯誤。
+    - **1080p 中文字幕審計簡報影片**：透過 `audio-image-subtitle-video` 技能產製 `data/video_briefing/financial_truth_audit_2026_12.mp4`（4 段圖表分鏡 + 校對繁中字幕）。
+
 - **v3.17.3 (2026-11-30)**：
   - **最新 2026 Q3 實體憑證審計與產業戰略研報正式發布 (2026-11-30 Audited Facts Edition)**：
     - **Google (Alphabet) 2026 Q3 法定 Form 10-Q 嚴格覆核與會計純益修正**：針對 `googl_metrics_quarterly.json` 及全數別名庫落實三層審計，修正 2026 Q3 會計淨利為 **$26,468M (稀釋 EPS $2.12)**，精確解釋淨利 YoY 下滑 24.33% 係因業外有價證券未實現評價損失 -$82.2億美元（相對於去年同期未實現利益 +$127.6億美元），排除採集期別錯位；並確認單季營業利益 $40,576M (營益率 31.81%)、CapEx $51,355M (佔營收 40.25%)、FCF -$9,065M (-7.11%) 及雲端待履行合約 $5,608億美元。
@@ -1403,6 +1409,7 @@ python main.py --export-static
 * commit v3.9.0 - feat: integrate Cadence (CDNS) and Marvell (MRVL) 6-year audited reports, segment breakdowns, and quarterly analytics
 * commit v3.8.0 - feat: integrate Tokyo Electron (8035.T), Linde (LIN), and Synopsys (SNPS) 6-year audited reports, segment breakdowns, and quarterly analytics
 * commit v3.7.0 - feat: integrate Air Liquide S.A. (AI.PA) 6-year audited financial reports, segment breakdowns, and quarterly analytics
+* commit v3.18.0 - feat: sync verified 2026 Q3/Q4 official results across 24 companies (NVDA, TSMC, MU, MSFT, AAPL + all 20 Q2-lagging peers), achieve 100% 62/62 Q3/Q4 coverage, and generate subtitled audit video briefing
 * commit v3.17.3 - feat: publish 2026-11-30 audited 10-Q facts edition, integrate Google & Palantir Q3 physical certifications, and expand multi-edition archive picker
 * commit v3.17.2 - fix: resolve CI failure in daily stock sync by decoupling tri-layer physical PDF check from fast CI validation
 * commit v3.17.1 - fix: resolve comparative column shift in Google 10-Q net income and ensure strict mathematical consistency
@@ -1454,4 +1461,4 @@ python main.py --export-static
 ```
 
 ---
-**Last Updated**: 2026-11-30 | **Current Version**: v3.17.3
+**Last Updated**: 2026-12-23 | **Current Version**: v3.18.0

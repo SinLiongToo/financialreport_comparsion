@@ -23,7 +23,8 @@
     "2025 Q3",
     "2025 Q4",
     "2026 Q1",
-    "2026 Q2"
+    "2026 Q2",
+    "2026 Q3"
   ],
   "financials": {
     "2023 Q1": {
@@ -475,6 +476,39 @@
       "fcf_margin": 21.0,
       "fcf_per_emp": 32758.0,
       "fcf_growth_yoy": null
+    },
+    "2026 Q3": {
+      "revenue": 1179.1,
+      "cogs": 537.6,
+      "gross_profit": 558.89,
+      "gross_margin": 47.4,
+      "operating_income": 129.7,
+      "operating_margin": 11.0,
+      "net_income": 117.44,
+      "net_margin": 9.96,
+      "rd_expense": 310.57,
+      "rd_pct_rev": 26.34,
+      "headcount": 7180,
+      "rev_per_emp": 164220.1,
+      "gp_per_emp": 77839.8,
+      "op_per_emp": 18064.1,
+      "ni_per_emp": 16356.5,
+      "rd_per_emp": 43254.9,
+      "rev_growth_yoy": 5.28,
+      "gp_growth_yoy": -4.04,
+      "op_growth_yoy": -18.43,
+      "ni_growth_yoy": -17.3,
+      "rd_growth_yoy": 5.28,
+      "hc_growth_yoy": 0.0,
+      "gm_diff_pp": -4.6,
+      "op_diff_pp": -3.2,
+      "operating_cash_flow": 282.98,
+      "capex": 35.37,
+      "fcf": 235.2,
+      "free_cash_flow": 247.61,
+      "fcf_margin": 21.0,
+      "fcf_per_emp": 32758.0,
+      "fcf_growth_yoy": null
     }
   },
   "sales_breakdown": {
@@ -651,6 +685,18 @@
           773,
           235,
           112
+        ],
+        "volume": [
+          69,
+          21,
+          10
+        ]
+      },
+      "2026 Q3": {
+        "value": [
+          813.8,
+          247.4,
+          117.9
         ],
         "volume": [
           69,

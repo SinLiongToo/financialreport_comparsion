@@ -17,4 +17,6 @@ download/
 **/download/
 *.pdf
 data/scratch_sec/
+data/video_briefing/
+data/video_briefing_en/
 *.temp.html
